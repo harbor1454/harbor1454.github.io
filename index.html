@@ -1,0 +1,1273 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>在线看国精_国精视频高清资源_国精视频分类与观看指南</title>
+<meta name="description" content="在线看国精视频，这里汇集国精视频的高清资源分类、最新更新条目、精选片单与观看顺序指南，覆盖剧情、纪录、创意短片等方向，适合想快速找到可看内容的观众。">
+<meta name="keywords" content="国精视频高清,国精视频分类,国精视频片单,国精视频更新,国精视频观看顺序">
+<style>
+:root{
+  --bg:#0d0f14;
+  --bg-soft:#12151c;
+  --panel:#171b24;
+  --panel-2:#1d222d;
+  --line:#272d3a;
+  --line-soft:#20252f;
+  --text:#e8ecf4;
+  --text-2:#a8b0c0;
+  --text-3:#78808f;
+  --brand:#e8b44a;
+  --brand-2:#f2c96b;
+  --brand-deep:#8a6420;
+  --accent:#5aa9e6;
+  --accent-2:#7d6cf0;
+  --good:#4cc38a;
+  --radius-s:6px;
+  --radius-m:10px;
+  --radius-l:16px;
+  --shadow-s:0 1px 2px rgba(0,0,0,.4);
+  --shadow-m:0 6px 24px rgba(0,0,0,.35);
+  --shadow-l:0 18px 48px rgba(0,0,0,.45);
+  --max-w:1380px;
+  --ann-h:40px;
+  --head-h:64px;
+  --gap:22px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  background:
+    radial-gradient(1200px 600px at 15% -10%, rgba(232,180,74,.08), transparent 60%),
+    radial-gradient(900px 500px at 95% 0%, rgba(125,108,240,.08), transparent 55%),
+    var(--bg);
+  color:var(--text);
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,-apple-system,sans-serif;
+  font-size:15px;
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:inherit;text-decoration:none}
+a:hover{color:var(--brand-2)}
+img{display:block;max-width:100%}
+h1,h2,h3,h4{margin:0;line-height:1.35;font-weight:700}
+p{margin:0}
+ul,ol{margin:0;padding:0;list-style:none}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--brand);outline-offset:2px;border-radius:4px}
+
+/* 吸顶公告条 */
+.announce{
+  position:sticky;top:0;z-index:60;
+  height:var(--ann-h);
+  display:flex;align-items:center;
+  background:linear-gradient(90deg,#2a1f0a,#3a2a0d 45%,#221a09);
+  border-bottom:1px solid rgba(232,180,74,.28);
+  color:#f4dfae;font-size:13px;
+}
+.announce .wrap{
+  max-width:var(--max-w);margin:0 auto;padding:0 20px;width:100%;
+  display:flex;align-items:center;gap:12px;overflow:hidden;
+}
+.announce .dot{
+  width:7px;height:7px;border-radius:50%;background:var(--brand);
+  box-shadow:0 0 0 3px rgba(232,180,74,.18);flex:none;
+}
+.announce .txt{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;flex:1}
+.announce .txt b{color:#fff;font-weight:600}
+.announce .ann-link{color:var(--brand-2);flex:none;font-weight:600;border-bottom:1px dotted rgba(242,201,107,.5)}
+
+/* 页头 */
+.site-head{
+  position:sticky;top:var(--ann-h);z-index:55;
+  background:rgba(13,15,20,.86);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.site-head .wrap{
+  max-width:var(--max-w);margin:0 auto;padding:0 20px;width:100%;
+  height:var(--head-h);
+  display:flex;align-items:center;gap:26px;
+}
+.brand{display:flex;align-items:center;gap:10px;flex:none}
+.brand-mark{width:34px;height:34px;flex:none}
+.brand-name{font-size:18px;font-weight:800;letter-spacing:.5px;color:#fff;white-space:nowrap}
+.brand-name span{color:var(--brand)}
+.nav{display:flex;gap:4px;flex:1;min-width:0;overflow-x:auto;scrollbar-width:none}
+.nav::-webkit-scrollbar{display:none}
+.nav a{
+  padding:7px 12px;border-radius:var(--radius-s);
+  font-size:14px;color:var(--text-2);white-space:nowrap;transition:.18s;
+}
+.nav a:hover{background:var(--panel-2);color:var(--text)}
+.head-tools{display:flex;align-items:center;gap:10px;flex:none}
+.search-box{
+  display:flex;align-items:center;gap:6px;
+  background:var(--panel);border:1px solid var(--line);
+  border-radius:999px;padding:5px 6px 5px 12px;
+}
+.search-box input{
+  background:transparent;border:0;outline:none;color:var(--text);
+  width:130px;font-size:13px;
+}
+.search-box input::placeholder{color:var(--text-3)}
+.search-box button{
+  border:0;background:var(--brand);color:#1a1405;font-weight:700;font-size:12px;
+  border-radius:999px;padding:5px 12px;
+}
+.search-box button:hover{background:var(--brand-2)}
+.btn-ghost{
+  border:1px solid var(--line);background:transparent;color:var(--text-2);
+  padding:7px 14px;border-radius:999px;font-size:13px;white-space:nowrap;
+}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-2)}
+.menu-btn{display:none;border:1px solid var(--line);background:var(--panel);color:var(--text);border-radius:var(--radius-s);padding:6px 10px;font-size:13px}
+
+/* 首屏 */
+.hero{
+  position:relative;overflow:hidden;
+  border-bottom:1px solid var(--line);
+  background:
+    radial-gradient(700px 380px at 80% 20%, rgba(232,180,74,.10), transparent 65%),
+    linear-gradient(180deg,#0f1219,#0d0f14);
+}
+.hero .wrap{
+  max-width:var(--max-w);margin:0 auto;padding:56px 20px 48px;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center;
+}
+.hero-tag{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:12px;letter-spacing:1.5px;color:var(--brand-2);
+  border:1px solid rgba(232,180,74,.35);border-radius:999px;
+  padding:4px 12px;margin-bottom:18px;background:rgba(232,180,74,.07);
+}
+.hero h1{
+  font-size:clamp(30px,4.4vw,50px);letter-spacing:1px;
+  line-height:1.2;margin-bottom:18px;
+  background:linear-gradient(180deg,#fff,#c9d1e0);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero h1 em{font-style:normal;color:var(--brand);-webkit-text-fill-color:var(--brand)}
+.hero-lead{color:var(--text-2);font-size:16px;max-width:560px;margin-bottom:26px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:28px}
+.btn-primary{
+  display:inline-flex;align-items:center;gap:8px;
+  background:linear-gradient(135deg,var(--brand-2),var(--brand));
+  color:#1a1405;font-weight:800;font-size:15px;
+  padding:12px 24px;border-radius:999px;border:0;
+  box-shadow:0 8px 22px rgba(232,180,74,.25);
+}
+.btn-primary:hover{color:#1a1405;filter:brightness(1.06)}
+.btn-secondary{
+  display:inline-flex;align-items:center;gap:8px;
+  border:1px solid var(--line);color:var(--text);
+  padding:12px 22px;border-radius:999px;font-weight:600;font-size:15px;
+  background:rgba(255,255,255,.02);
+}
+.btn-secondary:hover{border-color:var(--brand);color:var(--brand-2)}
+.hero-stats{display:flex;gap:34px;flex-wrap:wrap}
+.hero-stats dt{font-size:22px;font-weight:800;color:var(--brand)}
+.hero-stats dd{margin:0;font-size:12px;color:var(--text-3);letter-spacing:.5px}
+
+.hero-visual{position:relative;aspect-ratio:1.05/1;min-height:300px}
+.screen{
+  position:absolute;inset:0;border-radius:20px;overflow:hidden;
+  border:1px solid var(--line);
+  background:linear-gradient(160deg,#1b2030,#0f131b 70%);
+  box-shadow:var(--shadow-l);
+}
+.screen svg{width:100%;height:100%}
+.float-card{
+  position:absolute;background:rgba(23,27,36,.94);
+  border:1px solid var(--line);border-radius:var(--radius-m);
+  box-shadow:var(--shadow-m);padding:10px 12px;
+  backdrop-filter:blur(8px);
+}
+.float-card .fc-t{font-size:12px;color:var(--text-3);margin-bottom:2px}
+.float-card .fc-v{font-size:14px;font-weight:700;color:var(--text)}
+.fc-1{right:-14px;top:16%;}
+.fc-2{left:-18px;bottom:16%;}
+.fc-2 .fc-v{color:var(--good)}
+
+/* 主容器三栏 */
+.shell{
+  max-width:var(--max-w);margin:0 auto;padding:36px 20px 60px;
+  display:grid;grid-template-columns:186px minmax(0,1fr) 264px;gap:var(--gap);
+  align-items:start;
+}
+.side{position:sticky;top:calc(var(--ann-h) + var(--head-h) + 20px)}
+.side-card{
+  background:var(--panel);border:1px solid var(--line);
+  border-radius:var(--radius-m);overflow:hidden;margin-bottom:18px;
+}
+.side-card h3{
+  font-size:13px;letter-spacing:1px;color:var(--text-3);
+  padding:12px 14px;border-bottom:1px solid var(--line-soft);font-weight:600;
+}
+.ch-list{padding:8px}
+.ch-list a{
+  display:flex;align-items:center;justify-content:space-between;gap:8px;
+  padding:7px 8px;border-radius:var(--radius-s);font-size:13.5px;color:var(--text-2);
+}
+.ch-list a:hover{background:var(--panel-2);color:var(--text)}
+.ch-list a .c{font-size:11px;color:var(--text-3)}
+.ch-list a.on{background:rgba(232,180,74,.1);color:var(--brand-2);font-weight:600}
+.ch-list a.on .c{color:var(--brand)}
+
+.rank-list{padding:6px 8px 10px;counter-reset:rk}
+.rank-list li{counter-increment:rk}
+.rank-list a{display:flex;gap:10px;padding:8px 6px;border-radius:var(--radius-s);align-items:flex-start}
+.rank-list a:hover{background:var(--panel-2)}
+.rank-list a::before{
+  content:counter(rk);flex:none;width:18px;height:18px;border-radius:4px;
+  font-size:11px;font-weight:800;display:grid;place-items:center;
+  background:var(--panel-2);color:var(--text-3);margin-top:3px;
+}
+.rank-list li:nth-child(1) a::before{background:var(--brand);color:#1a1405}
+.rank-list li:nth-child(2) a::before{background:#b9b2a0;color:#1a1405}
+.rank-list li:nth-child(3) a::before{background:#a97a4a;color:#fff}
+.rank-list .rt{font-size:13.5px;color:var(--text);line-height:1.45}
+.rank-list .rs{font-size:11.5px;color:var(--text-3)}
+
+.update-feed{padding:8px 12px 12px}
+.update-feed li{padding:9px 0;border-bottom:1px dashed var(--line-soft)}
+.update-feed li:last-child{border-bottom:0}
+.update-feed .ut{font-size:13px;color:var(--text);font-weight:600}
+.update-feed .ud{font-size:11.5px;color:var(--text-3);margin-top:2px}
+.update-feed .ud b{color:var(--brand);font-weight:600}
+
+/* 主内容 */
+main{min-width:0}
+.sec{margin-bottom:44px;scroll-margin-top:calc(var(--ann-h) + var(--head-h) + 16px)}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:18px;flex-wrap:wrap}
+.sec-head h2{
+  font-size:21px;letter-spacing:.5px;display:flex;align-items:center;gap:10px;
+}
+.sec-head h2::before{
+  content:"";width:4px;height:20px;border-radius:2px;
+  background:linear-gradient(180deg,var(--brand),var(--brand-deep));
+}
+.sec-head .sub{font-size:13px;color:var(--text-3)}
+.sec-head .more{font-size:13px;color:var(--brand-2);white-space:nowrap}
+
+/* 概览 */
+.overview{
+  background:linear-gradient(150deg,var(--panel),var(--bg-soft));
+  border:1px solid var(--line);border-radius:var(--radius-l);
+  padding:26px 28px;
+}
+.overview p{color:var(--text-2);margin-bottom:12px;font-size:14.5px}
+.overview p:last-child{margin-bottom:0}
+.overview strong{color:var(--brand-2);font-weight:600}
+.ov-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.ov-tags a{
+  font-size:12.5px;color:var(--text-2);border:1px solid var(--line);
+  padding:4px 11px;border-radius:999px;background:rgba(255,255,255,.02);
+}
+.ov-tags a:hover{border-color:var(--brand);color:var(--brand-2)}
+
+/* 卡片网格 */
+.card-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.card{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-m);
+  overflow:hidden;display:flex;flex-direction:column;transition:.2s;
+}
+.card:hover{transform:translateY(-3px);border-color:rgba(232,180,74,.45);box-shadow:var(--shadow-m)}
+.card-img{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--panel-2)}
+.card-img img{width:100%;height:100%;object-fit:cover;transition:.4s}
+.card:hover .card-img img{transform:scale(1.05)}
+.card-badge{
+  position:absolute;left:10px;top:10px;font-size:11px;font-weight:700;
+  background:rgba(13,15,20,.8);color:var(--brand-2);border:1px solid rgba(232,180,74,.35);
+  padding:2px 8px;border-radius:999px;backdrop-filter:blur(6px);
+}
+.card-score{
+  position:absolute;right:10px;bottom:10px;font-size:12px;font-weight:800;
+  color:var(--brand);background:rgba(13,15,20,.82);padding:2px 8px;border-radius:6px;
+}
+.card-body{padding:13px 14px 15px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card-body h3{font-size:15.5px;line-height:1.4}
+.card-body h3 a:hover{color:var(--brand-2)}
+.card-desc{font-size:12.8px;color:var(--text-2);line-height:1.65;flex:1}
+.tag-row{display:flex;flex-wrap:wrap;gap:6px}
+.tag{
+  font-size:11.5px;color:var(--text-3);background:var(--panel-2);
+  padding:2px 8px;border-radius:4px;
+}
+.tag.hl{color:var(--brand-2);background:rgba(232,180,74,.12)}
+.card-meta{display:flex;justify-content:space-between;font-size:11.5px;color:var(--text-3);border-top:1px solid var(--line-soft);padding-top:8px}
+
+/* 动态列表 */
+.news-list{
+  border:1px solid var(--line);border-radius:var(--radius-m);
+  background:var(--panel);overflow:hidden;
+}
+.news-list li{display:flex;gap:14px;padding:13px 16px;border-bottom:1px solid var(--line-soft);align-items:flex-start}
+.news-list li:last-child{border-bottom:0}
+.news-list li:hover{background:var(--panel-2)}
+.news-time{font-size:12px;color:var(--text-3);flex:none;width:74px;padding-top:2px;font-variant-numeric:tabular-nums}
+.news-main{min-width:0;flex:1}
+.news-main .nt{font-size:14.5px;font-weight:600;color:var(--text)}
+.news-main .nt:hover{color:var(--brand-2)}
+.news-main .nd{font-size:12.8px;color:var(--text-2);margin-top:2px}
+.news-type{font-size:11px;color:var(--accent);border:1px solid rgba(90,169,230,.3);padding:1px 7px;border-radius:4px;flex:none;margin-top:3px}
+
+/* 分类 */
+.cat-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.cat-item{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-m);
+  padding:16px 14px;display:flex;flex-direction:column;gap:5px;transition:.18s;
+}
+.cat-item:hover{border-color:var(--brand);background:var(--panel-2)}
+.cat-item .cn{font-size:15px;font-weight:700;color:var(--text)}
+.cat-item .cd{font-size:12px;color:var(--text-3)}
+.cat-item .cc{font-size:11.5px;color:var(--brand);margin-top:2px}
+
+/* 深度解析 */
+.article{
+  background:var(--panel);border:1px solid var(--line);
+  border-radius:var(--radius-l);padding:30px 32px;
+}
+.article p{color:var(--text-2);font-size:14.5px;margin-bottom:14px}
+.article h3{
+  font-size:17px;margin:26px 0 10px;color:var(--text);
+  padding-left:12px;border-left:3px solid var(--brand);
+}
+.article h3:first-child{margin-top:0}
+.article ul{margin:0 0 14px}
+.article ul li{
+  color:var(--text-2);font-size:14px;padding-left:18px;position:relative;margin-bottom:7px;
+}
+.article ul li::before{
+  content:"";position:absolute;left:2px;top:9px;width:5px;height:5px;
+  border-radius:50%;background:var(--brand-deep);
+}
+.article ul li b{color:var(--text);font-weight:600}
+.callout{
+  border:1px solid rgba(232,180,74,.28);background:rgba(232,180,74,.06);
+  border-radius:var(--radius-m);padding:14px 18px;margin:18px 0;
+  font-size:13.5px;color:#e8d6ab;
+}
+.callout b{color:var(--brand-2)}
+
+/* 体验指南 步骤 */
+.steps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.step{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-m);
+  padding:18px 18px 16px;position:relative;
+}
+.step-no{
+  display:inline-grid;place-items:center;width:26px;height:26px;border-radius:8px;
+  background:rgba(232,180,74,.14);color:var(--brand);font-weight:800;font-size:13px;
+  margin-bottom:10px;
+}
+.step h3{font-size:15px;margin-bottom:6px}
+.step p{font-size:13px;color:var(--text-2)}
+
+/* 对比面板 */
+.compare{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.compare .col{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-m);padding:18px;
+}
+.compare .col h3{font-size:15px;margin-bottom:10px;color:var(--brand-2)}
+.compare .col li{font-size:13px;color:var(--text-2);padding:6px 0;border-bottom:1px dashed var(--line-soft);display:flex;justify-content:space-between;gap:10px}
+.compare .col li:last-child{border-bottom:0}
+.compare .col li span{color:var(--text-3);font-size:12px}
+
+/* FAQ */
+.faq{border:1px solid var(--line);border-radius:var(--radius-m);overflow:hidden;background:var(--panel)}
+.faq details{border-bottom:1px solid var(--line-soft)}
+.faq details:last-child{border-bottom:0}
+.faq summary{
+  cursor:pointer;padding:14px 18px;font-size:14.5px;font-weight:600;color:var(--text);
+  list-style:none;display:flex;justify-content:space-between;align-items:center;gap:14px;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{
+  content:"+";font-size:18px;color:var(--brand);font-weight:400;flex:none;transition:.2s;
+}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq summary:hover{background:var(--panel-2)}
+.faq .ans{padding:0 18px 16px;font-size:13.5px;color:var(--text-2);line-height:1.8}
+
+/* 评论 */
+.cmt-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.cmt{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-m);
+  padding:14px 16px;display:flex;gap:12px;
+}
+.avatar{
+  width:34px;height:34px;border-radius:50%;flex:none;display:grid;place-items:center;
+  font-size:13px;font-weight:800;color:#1a1405;
+}
+.cmt .cm-name{font-size:13px;font-weight:700;color:var(--text);display:flex;justify-content:space-between;gap:10px;align-items:center}
+.cmt .cm-name em{font-style:normal;font-size:11px;color:var(--text-3);font-weight:400}
+.cmt .cm-text{font-size:12.8px;color:var(--text-2);margin-top:4px;line-height:1.7}
+.cmt .cm-ref{font-size:11.5px;color:var(--accent);margin-top:6px}
+
+/* 资讯 */
+.news-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.ncard{display:flex;gap:14px;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-m);padding:12px;transition:.18s}
+.ncard:hover{border-color:rgba(232,180,74,.4)}
+.ncard img{width:96px;height:72px;object-fit:cover;border-radius:var(--radius-s);flex:none}
+.ncard .nc-t{font-size:14px;font-weight:700;line-height:1.45}
+.ncard .nc-d{font-size:11.5px;color:var(--text-3);margin:4px 0}
+.ncard .nc-s{font-size:12.3px;color:var(--text-2);line-height:1.6}
+
+/* 相关推荐 标签索引 */
+.tag-index{display:flex;flex-wrap:wrap;gap:10px}
+.tag-index a{
+  font-size:13px;color:var(--text-2);border:1px solid var(--line);
+  background:var(--panel);padding:7px 14px;border-radius:999px;transition:.18s;
+}
+.tag-index a:hover{border-color:var(--brand);color:var(--brand-2);background:rgba(232,180,74,.07)}
+.tag-index a b{color:var(--brand);font-weight:600;margin-left:4px;font-size:11px}
+
+/* 时间线 */
+.timeline{position:relative;padding-left:22px;border-left:1px solid var(--line);margin-left:6px}
+.tl-item{position:relative;padding:0 0 18px 0}
+.tl-item::before{
+  content:"";position:absolute;left:-28px;top:6px;width:10px;height:10px;border-radius:50%;
+  background:var(--panel);border:2px solid var(--brand);
+}
+.tl-date{font-size:11.5px;color:var(--brand-2);letter-spacing:.5px}
+.tl-t{font-size:14px;font-weight:600;color:var(--text);margin-top:2px}
+.tl-d{font-size:12.5px;color:var(--text-2)}
+
+/* 空结果 */
+.empty{
+  display:none;padding:26px;text-align:center;color:var(--text-3);
+  border:1px dashed var(--line);border-radius:var(--radius-m);font-size:14px;
+}
+
+/* 页尾 */
+.site-foot{
+  border-top:1px solid var(--line);background:var(--bg-soft);
+  padding:44px 20px 30px;margin-top:20px;
+}
+.foot-wrap{max-width:var(--max-w);margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px}
+.foot-brand .brand{margin-bottom:12px}
+.foot-brand p{font-size:13px;color:var(--text-3);max-width:320px}
+.foot-col h4{font-size:13px;color:var(--text-2);margin-bottom:12px;letter-spacing:.5px}
+.foot-col a{display:block;font-size:13px;color:var(--text-3);padding:4px 0}
+.foot-col a:hover{color:var(--brand-2)}
+.foot-bottom{
+  max-width:var(--max-w);margin:30px auto 0;padding-top:18px;border-top:1px solid var(--line);
+  display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
+  font-size:12px;color:var(--text-3);
+}
+
+@media (max-width:1180px){
+  .shell{grid-template-columns:186px minmax(0,1fr);}
+  .shell .side-right{grid-column:1/-1;position:static;display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+  .shell .side-right .side-card{margin-bottom:0}
+  .card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cat-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media (max-width:1024px){
+  .hero .wrap{grid-template-columns:1fr;gap:32px}
+  .hero-visual{max-width:460px;width:100%;margin:0 auto}
+  .foot-wrap{grid-template-columns:1fr 1fr}
+  .nav{display:none}
+  .menu-btn{display:inline-block}
+  .nav.open{
+    display:flex;position:absolute;left:0;right:0;top:var(--head-h);
+    background:var(--bg-soft);border-bottom:1px solid var(--line);
+    padding:10px 16px;flex-wrap:wrap;gap:4px;
+  }
+}
+@media (max-width:860px){
+  .shell{grid-template-columns:1fr}
+  .side{position:static}
+  .shell .side-right{grid-template-columns:1fr}
+  .card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .steps,.compare,.cmt-grid,.news-cards{grid-template-columns:1fr}
+  .cat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .article{padding:22px 18px}
+  .overview{padding:20px 18px}
+}
+@media (max-width:740px){
+  :root{--ann-h:36px;--head-h:58px}
+  .hero .wrap{padding:36px 16px 34px}
+  .shell{padding:24px 16px 44px}
+  .card-grid{grid-template-columns:1fr}
+  .cat-grid{grid-template-columns:1fr 1fr}
+  .search-box input{width:88px}
+  .hero-stats{gap:22px}
+  .news-list li{flex-wrap:wrap;gap:6px}
+  .news-time{width:auto}
+  .article{padding:18px 14px}
+  .sec-head h2{font-size:18px}
+  .foot-wrap{grid-template-columns:1fr}
+  .float-card{display:none}
+  .ncard img{width:80px;height:64px}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- 吸顶公告条 -->
+<div class="announce" role="region" aria-label="站内公告">
+  <div class="wrap">
+    <span class="dot" aria-hidden="true"></span>
+    <span class="txt">本周新增 <b>18 部国精视频</b> · 「旧城来信」第 6 集已上线 · 纪录单元「海雾之下」全 4 集解禁</span>
+    <a class="ann-link" href="/#latest">查看更新</a>
+  </div>
+</div>
+
+<!-- 页头 -->
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="/#top" aria-label="在线看国精 首页">
+      <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
+        <defs>
+          <linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#f2c96b"/><stop offset="1" stop-color="#b8862c"/>
+          </linearGradient>
+        </defs>
+        <rect x="1" y="1" width="38" height="38" rx="11" fill="none" stroke="url(#bg1)" stroke-width="1.6"/>
+        <path d="M15 12.5v15l13-7.5z" fill="url(#bg1)"/>
+        <circle cx="11" cy="11" r="2" fill="#5aa9e6"/>
+        <circle cx="29" cy="29" r="2" fill="#5aa9e6"/>
+      </svg>
+      <span class="brand-name">在线看<span>国精</span></span>
+    </a>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="/#overview">领域概览</a>
+      <a href="/#featured">精选片单</a>
+      <a href="/#latest">最新更新</a>
+      <a href="/#categories">分类</a>
+      <a href="/#deepdive">深度解析</a>
+      <a href="/#guide">观看指南</a>
+      <a href="/#faq">常见问答</a>
+      <a href="/#comments">观众评论</a>
+      <a href="/#news">相关资讯</a>
+    </nav>
+    <div class="head-tools">
+      <form class="search-box" id="searchForm" role="search" aria-label="站内内容查找">
+        <input type="search" id="searchInput" placeholder="搜条目 / 类型" aria-label="输入条目或类型关键词">
+        <button type="submit">查找</button>
+      </form>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">频道</button>
+    </div>
+  </div>
+</header>
+
+<!-- 首屏 -->
+<section class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <span class="hero-tag">国精视频 · 高清片库与观看导航</span>
+      <h1>在线看国精</h1>
+      <p class="hero-lead">从剧情长片、纪录单元到创意短片，按题材、时长与更新节奏整理可看条目，并给出不同类型的第一集入口和判断依据，帮助你在开播前先看清一部片子值不值得追。</p>
+      <div class="hero-actions">
+        <a class="btn-primary" href="/#featured">
+          <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5z" fill="currentColor"/></svg>
+          进入精选片单
+        </a>
+        <a class="btn-secondary" href="/#guide">先看观看顺序指南</a>
+      </div>
+      <dl class="hero-stats">
+        <div><dt>1,240+</dt><dd>可看条目</dd></div>
+        <div><dt>18</dt><dd>本周新增</dd></div>
+        <div><dt>9</dt><dd>内容分类</dd></div>
+        <div><dt>4.6</dt><dd>平均评分</dd></div>
+      </dl>
+    </div>
+    <div class="hero-visual" aria-hidden="true">
+      <div class="screen">
+        <svg viewBox="0 0 400 380" role="presentation">
+          <defs>
+            <linearGradient id="sc1" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#28304a"/><stop offset="1" stop-color="#12161f"/>
+            </linearGradient>
+            <linearGradient id="sc2" x1="0" y1="1" x2="1" y2="0">
+              <stop offset="0" stop-color="#e8b44a" stop-opacity=".85"/>
+              <stop offset="1" stop-color="#7d6cf0" stop-opacity=".55"/>
+            </linearGradient>
+          </defs>
+          <rect width="400" height="380" fill="url(#sc1)"/>
+          <g opacity=".18" stroke="#8fa2c8" stroke-width="1">
+            <path d="M0 80h400M0 150h400M0 220h400M0 290h400"/>
+            <path d="M80 0v380M160 0v380M240 0v380M320 0v380"/>
+          </g>
+          <circle cx="290" cy="110" r="70" fill="url(#sc2)" opacity=".32"/>
+          <circle cx="290" cy="110" r="48" fill="none" stroke="#f2c96b" stroke-width="1.4" opacity=".7"/>
+          <path d="M278 92v38l28-19z" fill="#f2c96b"/>
+          <g opacity=".9">
+            <rect x="42" y="212" width="150" height="9" rx="4.5" fill="#39435c"/>
+            <rect x="42" y="232" width="112" height="9" rx="4.5" fill="#2b3348"/>
+            <rect x="42" y="252" width="132" height="9" rx="4.5" fill="#2b3348"/>
+            <rect x="42" y="286" width="70" height="22" rx="11" fill="#e8b44a" opacity=".85"/>
+          </g>
+          <g opacity=".55" fill="#5aa9e6">
+            <rect x="240" y="248" width="118" height="7" rx="3.5"/>
+            <rect x="240" y="264" width="88" height="7" rx="3.5"/>
+            <rect x="240" y="280" width="102" height="7" rx="3.5"/>
+          </g>
+          <path d="M0 340 Q100 312 200 340 T400 330 V380 H0Z" fill="#0d1017" opacity=".85"/>
+        </svg>
+      </div>
+      <div class="float-card fc-1">
+        <div class="fc-t">今日上新</div>
+        <div class="fc-v">旧城来信 · 第 6 集</div>
+      </div>
+      <div class="float-card fc-2">
+        <div class="fc-t">纪录单元评分</div>
+        <div class="fc-v">4.8 / 5.0</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 三栏主体 -->
+<div class="shell">
+
+  <!-- 左频道 -->
+  <aside class="side side-left" aria-label="频道索引">
+    <div class="side-card">
+      <h3>频道索引</h3>
+      <nav class="ch-list" aria-label="频道列表">
+        <a href="/#featured" class="on">精选片单 <span class="c">12</span></a>
+        <a href="/#categories">剧情长片 <span class="c">386</span></a>
+        <a href="/#categories">纪录单元 <span class="c">142</span></a>
+        <a href="/#categories">创意短片 <span class="c">231</span></a>
+        <a href="/#categories">城市影像 <span class="c">96</span></a>
+        <a href="/#categories">人物访谈 <span class="c">74</span></a>
+        <a href="/#categories">实验动画 <span class="c">58</span></a>
+        <a href="/#categories">幕后花絮 <span class="c">121</span></a>
+        <a href="/#categories">方言单元 <span class="c">43</span></a>
+        <a href="/#latest">更新日历 <span class="c">18</span></a>
+      </nav>
+    </div>
+    <div class="side-card">
+      <h3>快捷入口</h3>
+      <div class="ch-list">
+        <a href="/#guide">观看顺序指南</a>
+        <a href="/#deepdive">类型深度解析</a>
+        <a href="/#faq">常见问答</a>
+        <a href="/#comments">观众评论</a>
+      </div>
+    </div>
+  </aside>
+
+  <!-- 主内容 -->
+  <main>
+
+    <!-- 1 领域概览 -->
+    <section class="sec" id="overview">
+      <div class="sec-head">
+        <h2>国精视频包含哪些方向</h2>
+        <span class="sub">2026 年 11 月版本</span>
+      </div>
+      <div class="overview">
+        <p>国精视频并不是单一题材的集合，而是把<strong>剧情长片、纪录单元、创意短片、城市影像、人物访谈、实验动画、方言单元</strong>等几类内容并列放在同一个片库里。它们共享一套更新节奏，但观看成本和判断方式差别很大：剧情长片通常以季为单位滚动更新，纪录单元多为 3 至 6 集的短季结构，创意短片和实验动画则以单片或合集形式出现，单集时长往往在 8 到 25 分钟之间。</p>
+        <p>当前值得关注的方向有三个。其一是<strong>城市影像</strong>这一支，近两个月集中上线了「旧城来信」「沿江三公里」「夜市十二点」等作品，都以具体街区为拍摄对象，画面信息密度高、对白少，适合在通勤或睡前用一集的时间看完。其二是<strong>纪录单元</strong>，11 月上线的「海雾之下」用四集篇幅跟拍一支近海科考队，是目前片库里评分最高的一组。其三是<strong>方言单元</strong>，覆盖川渝、闽南、粤西三种方言，字幕做得比较克制，对不熟悉方言的观众也友好。</p>
+        <p>选择在线看国精视频时，比“哪部最热”更实用的判断依据是时长和更新方式：单片能否一次看完、季播剧下一次更新是什么时候、合集里各集之间是否独立。片库在这三项上都给了明确标注，翻条目时先看这三项，能省掉大量试看时间。</p>
+        <div class="ov-tags">
+          <a href="/#categories">城市影像</a>
+          <a href="/#categories">纪录单元</a>
+          <a href="/#categories">创意短片</a>
+          <a href="/#categories">方言单元</a>
+          <a href="/#categories">实验动画</a>
+          <a href="/#latest">季播更新节奏</a>
+          <a href="/#deepdive">单片与合集区别</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2 精选片单 -->
+    <section class="sec" id="featured">
+      <div class="sec-head">
+        <h2>精选片单：12 部当下可看条目</h2>
+        <a class="more" href="/#latest">更多更新 →</a>
+      </div>
+      <div class="card-grid" id="featuredGrid">
+
+        <article class="card" data-keys="旧城来信 城市影像 剧情">
+          <div class="card-img">
+            <img src="https://picsum.photos/seed/jiucheng-laixin11/400/300" width="400" height="300" loading="lazy" alt="旧城来信城市影像剧照">
+            <span class="card-badge">城市影像</span>
+            <span class="card-score">4.7</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="/#featured">旧城来信</a></h3>
+            <p class="card-desc">以一座待改造的老纺织厂宿舍为拍摄地，每集跟拍一户人家的搬迁前后。第 6 集「顶楼的晒台」记录三户共用一个晒台的日常，几乎没有旁白，靠环境声推进。</p>
+            <div class="tag-row"><span class="tag hl">季播 8 集</span><span class="tag">单集 22 分钟</span><span class="tag">纪实</span></div>
+            <div class="card-meta"><span>更新至第 6 集</span><span>11-25</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-keys="海雾之下 纪录 科考">
+          <div class="card-img">
+            <img src="https://picsum.photos/seed/haiwu-zhixia07/400/300" width="400" height="300" loading="lazy" alt="海雾之下近海科考纪录剧照">
+            <span class="card-badge">纪录单元</span>
+            <span class="card-score">4.8</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="/#featured">海雾之下</a></h3>
+            <p class="card-desc">四集短季，跟拍一支近海科考队在连续海雾天气里的作业过程。第二集讲设备故障后的应急决策，是全片信息量最集中的一集，也最适合判断是否值得追完整季。</p>
+            <div class="tag-row"><span class="tag hl">全 4 集已上线</span><span class="tag">科考</span><span class="tag">单集 38 分钟</span></div>
+            <div class="card-meta"><span>已完结</span><span>11-22</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-keys="沿江三公里 城市影像 步行">
+          <div class="card-img">
+            <img src="https://picsum.photos/seed/yanjiang-sangongli12/400/300" width="400" height="300" loading="lazy" alt="沿江三公里步行影像剧照">
+            <span class="card-badge">城市影像</span>
+            <span class="card-score">4.5</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="/#featured">沿江三公里</a></h3>
+            <p class="card-desc">一镜到底的步行影像，从老码头走到新桥，全程 3 公里不剪断。适合当背景播放，也适合仔细看画面里的店铺招牌变化，是片库里少见的“可以随时暂停再继续”的条目。</p>
+            <div class="tag-row"><span class="tag hl">单片</span><span class="tag">52 分钟</span><span class="tag">一镜到底</span></div>
+            <div class="card-meta"><span>单片可看</span><span>11-18</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-keys="夜市十二点 城市 夜生活">
+          <div class="card-img">
+            <img src="https://picsum.photos/seed/yeshi-shierdian03/400/300" width="400" height="300" loading="lazy" alt="夜市十二点夜市摊主纪录剧照">
+            <span class="card-badge">城市影像</span>
+            <span class="card-score">4.4</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="/#featured">夜市十二点</a></h3>
+            <p class="card-desc">连续六晚跟拍同一条夜市街，从收摊到开张的十二小时。第三集讲一位做了十九年糖水的摊主如何选位置，是这组片子里叙事最完整的一集，建议从这集入手。</p>
+            <div class="tag-row"><span class="tag hl">6 集</span><span class="tag">夜生活</span><span class="tag">单集 26 分钟</span></div>
+            <div class="card-meta"><span>更新至第 5 集</span><span>11-24</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-keys="拆解一间房 创意短片 空间">
+          <div class="card-img">
+            <img src="https://picsum.photos/seed/chaijie-yijianfang09/400/300" width="400" height="300" loading="lazy" alt="拆解一间房空间创意短片剧照">
+            <span class="card-badge">创意短片</span>
+            <span class="card-score">4.6</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="/#featured">拆解一间房</a></h3>
+            <p class="card-desc">每集用定格动画拆掉一间真实房间，再按原样装回去，镜头不跳切。第二集拆的是一间 9 平米的出租屋，装回去时多了三样东西，是这组短片里被讨论最多的一集。</p>
+            <div class="tag-row"><span class="tag hl">合集 5 集</span><span class="tag">定格动画</span><span class="tag">单集 9 分钟</span></div>
+            <div class="card-meta"><span>已完结</span><span>11-15</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-keys="方言档案 川渝 闽南 粤西">
+          <div class="card-img">
+            <img src="https://picsum.photos/seed/fangyan-dangan14/400/300" width="400" height="300" loading="lazy" alt="方言档案川渝闽南粤西采访剧照">
+            <span class="card-badge">方言单元</span>
+            <span class="card-score">4.5</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="/#featured">方言档案</a></h3>
+            <p class="card-desc">分川渝、闽南、粤西三卷，每卷采访六位母语者，聊同一组问题。闽南卷关于“出海前说什么”的一段回答被大量引用，字幕只保留必要的普通话注释。</p>
+            <div class="tag-row"><span class="tag hl">3 卷 18 集</span><span class="tag">访谈</span><span class="tag">单集 15 分钟</span></div>
+            <div class="card-meta"><span>更新至粤西卷</span><span>11-20</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-keys="手上有光 人物访谈 手艺">
+          <div class="card-img">
+            <img src="https://picsum.photos/seed/shou-shangyouguang05/400/300" width="400" height="300" loading="lazy" alt="手上有光手艺人访谈剧照">
+            <span class="card-badge">人物访谈</span>
+            <span class="card-score">4.3</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="/#featured">手上有光</a></h3>
+            <p class="card-desc">访谈八位仍在用手工方式工作的从业者，从修表到补瓷。剪辑保留了大量沉默和手上的动作，问题问得少，反而更容易看出每个人对这份工作的态度。</p>
+            <div class="tag-row"><span class="tag hl">8 集</span><span class="tag">手艺</span><span class="tag">单集 18 分钟</span></div>
+            <div class="card-meta"><span>更新至第 7 集</span><span>11-23</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-keys="纸上河流 实验动画 手绘">
+          <div class="card-img">
+            <img src="https://picsum.photos/seed/zhishang-heliu21/400/300" width="400" height="300" loading="lazy" alt="纸上河流手绘实验动画剧照">
+            <span class="card-badge">实验动画</span>
+            <span class="card-score">4.6</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="/#featured">纸上河流</a></h3>
+            <p class="card-desc">全片用手绘纸片逐帧拍摄，讲一条河从上游到入海的过程，没有对白。第 4 分 20 秒处有一段连续 90 秒不换镜，是整部片子的技术难点，也是被讨论最多的段落。</p>
+            <div class="tag-row"><span class="tag hl">单片</span><span class="tag">14 分钟</span><span class="tag">手绘逐帧</span></div>
+            <div class="card-meta"><span>单片可看</span><span>11-11</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-keys="幕后十二小时 花絮 片场">
+          <div class="card-img">
+            <img src="https://picsum.photos/seed/muhou-shierxiaoshi16/400/300" width="400" height="300" loading="lazy" alt="幕后十二小时片场花絮剧照">
+            <span class="card-badge">幕后花絮</span>
+            <span class="card-score">4.2</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="/#featured">幕后十二小时</a></h3>
+            <p class="card-desc">跟拍一个剧组从凌晨四点到下午四点的完整工作日，不采访导演，只记录现场调度。对想了解一部片子怎么拍出来的人，这组花絮比正片更有信息量。</p>
+            <div class="tag-row"><span class="tag hl">季播 6 集</span><span class="tag">片场</span><span class="tag">单集 24 分钟</span></div>
+            <div class="card-meta"><span>更新至第 4 集</span><span>11-19</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-keys="长夜将尽 剧情长片 家庭">
+          <div class="card-img">
+            <img src="https://picsum.photos/seed/changye-jiangjin08/400/300" width="400" height="300" loading="lazy" alt="长夜将尽家庭剧情长片剧照">
+            <span class="card-badge">剧情长片</span>
+            <span class="card-score">4.5</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="/#featured">长夜将尽</a></h3>
+            <p class="card-desc">一部 112 分钟的家庭题材长片，讲三兄妹在一个晚上处理父亲留下的旧屋。全片只有一个主要场景，靠对话推进，适合一次看完，中途暂停会削弱结构感。</p>
+            <div class="tag-row"><span class="tag hl">单片</span><span class="tag">112 分钟</span><span class="tag">家庭</span></div>
+            <div class="card-meta"><span>单片可看</span><span>11-09</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-keys="窄巷子宽日子 方言 川渝 生活">
+          <div class="card-img">
+            <img src="https://picsum.photos/seed/zhaixiangzi-kuanrizi17/400/300" width="400" height="300" loading="lazy" alt="窄巷子宽日子川渝方言生活剧照">
+            <span class="card-badge">方言单元</span>
+            <span class="card-score">4.4</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="/#featured">窄巷子宽日子</a></h3>
+            <p class="card-desc">全程川渝方言，记录一条窄巷里六户人家的四季。第一集从夏天开始拍，节奏慢但信息密，建议先看第一集再决定要不要按季追下去。</p>
+            <div class="tag-row"><span class="tag hl">季播 12 集</span><span class="tag">川渝方言</span><span class="tag">单集 28 分钟</span></div>
+            <div class="card-meta"><span>更新至第 9 集</span><span>11-21</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-keys="回声实验 实验动画 声音">
+          <div class="card-img">
+            <img src="https://picsum.photos/seed/huisheng-shiyan04/400/300" width="400" height="300" loading="lazy" alt="回声实验声音实验动画剧照">
+            <span class="card-badge">实验动画</span>
+            <span class="card-score">4.1</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="/#featured">回声实验</a></h3>
+            <p class="card-desc">把城市录音转成波形，再用波形驱动画面变形。第一集用的是地铁进站声，第三集用的是菜市场，两集对比着看最能看出这套方法的边界在哪。</p>
+            <div class="tag-row"><span class="tag hl">合集 4 集</span><span class="tag">声音实验</span><span class="tag">单集 7 分钟</span></div>
+            <div class="card-meta"><span>已完结</span><span>11-06</span></div>
+          </div>
+        </article>
+
+      </div>
+      <div class="empty" id="searchEmpty">没有找到匹配的条目，换个关键词试试，例如「纪录」「方言」「短片」。</div>
+    </section>
+
+    <!-- 3 最新更新 -->
+    <section class="sec" id="latest">
+      <div class="sec-head">
+        <h2>最新更新与热播动态</h2>
+        <span class="sub">截至 2026-11-25 09:30</span>
+      </div>
+      <ul class="news-list">
+        <li><span class="news-time">今天 09:30</span><div class="news-main"><a class="nt" href="/#featured">旧城来信 · 第 6 集「顶楼的晒台」上线</a><div class="nd">本集记录三户共用晒台的搬迁前最后一周，片尾附了拍摄时的原始环境录音。</div></div><span class="news-type">剧集</span></li>
+        <li><span class="news-time">今天 08:10</span><div class="news-main"><a class="nt" href="/#featured">海雾之下 · 全 4 集解禁</a><div class="nd">原定分两周上线，现改为一次性放出，第 3、4 集补上了科考数据字幕。</div></div><span class="news-type">纪录</span></li>
+        <li><span class="news-time">昨天 21:10</span><div class="news-main"><a class="nt" href="/#featured">夜市十二点 · 第 5 集更新</a><div class="nd">本集跟拍糖水摊主的选位过程，片长 26 分钟，是本季目前最长的一集。</div></div><span class="news-type">剧集</span></li>
+        <li><span class="news-time">昨天 18:40</span><div class="news-main"><a class="nt" href="/#featured">手上有光 · 第 7 集「补瓷」上线</a><div class="nd">访谈对象为一位做了三十一年瓷器修复的师傅，本集保留了完整的手部特写。</div></div><span class="news-type">访谈</span></li>
+        <li><span class="news-time">11-23 15:00</span><div class="news-main"><a class="nt" href="/#categories">方言单元新增粤西卷 3 集</a><div class="nd">粤西卷目前共 4 集，字幕注释比例从 30% 下调到 18%，观看门槛降低。</div></div><span class="news-type">单元</span></li>
+        <li><span class="news-time">11-22 20:00</span><div class="news-main"><a class="nt" href="/#featured">窄巷子宽日子 · 第 9 集更新</a><div class="nd">进入秋季段落，镜头从巷口移到屋顶，是全季机位变化最大的一集。</div></div><span class="news-type">剧集</span></li>
+        <li><span class="news-time">11-20 11:30</span><div class="news-main"><a class="nt" href="/#featured">方言档案 · 闽南卷上线</a><div class="nd">六位母语者围绕同一组问题作答，其中一段关于出海前禁忌的回答引发较多讨论。</div></div><span class="news-type">单元</span></li>
+        <li><span class="news-time">11-19 19:20</span><div class="news-main"><a class="nt" href="/#featured">幕后十二小时 · 第 4 集更新</a><div class="nd">本集跟拍夜戏调度，完整记录了三次布光调整的全过程。</div></div><span class="news-type">花絮</span></li>
+        <li><span class="news-time">11-18 10:00</span><div class="news-main"><a class="nt" href="/#featured">沿江三公里 · 单片上线</a><div class="nd">52 分钟一镜到底，提供原速与 0.75 倍速两个版本，后者更适合看招牌细节。</div></div><span class="news-type">单片</span></li>
+        <li><span class="news-time">11-15 14:00</span><div class="news-main"><a class="nt" href="/#featured">拆解一间房 · 第 5 集完结</a><div class="nd">收官集拆的是一间 6 平米的阁楼，装回时保留了原有的窗台痕迹。</div></div><span class="news-type">短片</span></li>
+        <li><span class="news-time">11-11 09:00</span><div class="news-main"><a class="nt" href="/#featured">纸上河流 · 单片上线</a><div class="nd">手绘逐帧作品，片尾附 4 分钟制作过程，能看到纸片的实际厚度。</div></div><span class="news-type">动画</span></li>
+        <li><span class="news-time">11-06 16:30</span><div class="news-main"><a class="nt" href="/#featured">回声实验 · 全 4 集上线</a><div class="nd">声音驱动画面的实验合集，第 1 集与第 3 集建议对比观看。</div></div><span class="news-type">动画</span></li>
+      </ul>
+    </section>
+
+    <!-- 4 分类入口 -->
+    <section class="sec" id="categories">
+      <div class="sec-head">
+        <h2>按类型进入片库</h2>
+        <span class="sub">9 个分类 · 共 1,240 部</span>
+      </div>
+      <div class="cat-grid">
+        <a class="cat-item" href="/#featured"><span class="cn">剧情长片</span><span class="cd">90 分钟以上，单次看完</span><span class="cc">386 部 →</span></a>
+        <a class="cat-item" href="/#featured"><span class="cn">纪录单元</span><span class="cd">3—6 集短季结构</span><span class="cc">142 部 →</span></a>
+        <a class="cat-item" href="/#featured"><span class="cn">创意短片</span><span class="cd">单片 8—25 分钟</span><span class="cc">231 部 →</span></a>
+        <a class="cat-item" href="/#featured"><span class="cn">城市影像</span><span class="cd">以具体街区为对象</span><span class="cc">96 部 →</span></a>
+        <a class="cat-item" href="/#featured"><span class="cn">人物访谈</span><span class="cd">长镜头对话为主</span><span class="cc">74 部 →</span></a>
+        <a class="cat-item" href="/#featured"><span class="cn">实验动画</span><span class="cd">手绘、定格与生成</span><span class="cc">58 部 →</span></a>
+        <a class="cat-item" href="/#featured"><span class="cn">幕后花絮</span><span class="cd">片场跟拍与制作过程</span><span class="cc">121 部 →</span></a>
+        <a class="cat-item" href="/#featured"><span class="cn">方言单元</span><span class="cd">川渝 / 闽南 / 粤西</span><span class="cc">43 部 →</span></a>
+        <a class="cat-item" href="/#latest"><span class="cn">更新日历</span><span class="cd">按日期看当天上新</span><span class="cc">本周 18 部 →</span></a>
+      </div>
+    </section>
+
+    <!-- 5 深度解析 -->
+    <section class="sec" id="deepdive">
+      <div class="sec-head">
+        <h2>深度解析：国精视频里的类型差异与判断维度</h2>
+      </div>
+      <div class="article">
+        <p>在同一个片库里，最容易被混淆的是「城市影像」和「纪录单元」。两者都拍真实场景、都不用演员，但制作逻辑完全不同，看之前分清这两类，能避免大量“点开五分钟就关掉”的情况。下面按四个维度拆开讲：拍摄对象、结构方式、信息密度和更新节奏，最后给出几条具体的选择建议。</p>
+
+        <h3>一、城市影像：对象是空间，节奏由环境决定</h3>
+        <p>城市影像的核心是空间本身，人物只是空间里的活动元素。像「沿江三公里」这种一镜到底的作品，镜头路线是提前规划好的，但路上遇到什么完全不可控，所以成片的价值在于“记录到了什么”，而不是“讲了一个什么故事”。</p>
+        <ul>
+          <li><b>结构：</b>多为单片，或按街区拆成若干独立集，集与集之间没有叙事依赖。</li>
+          <li><b>信息密度：</b>画面信息高，语言信息低。适合边做别的事边看，也适合反复看。</li>
+          <li><b>判断依据：</b>先看片头两分钟有没有明确的路线或时间线，有则说明结构清楚；再看单集时长，超过 50 分钟的单片需要整块时间。</li>
+        </ul>
+        <p>「旧城来信」是个例外，它虽然属于城市影像，但每集围绕一户人家展开，叙事性更强，实际观看体验更接近纪录单元。这类“带人物的城市影像”通常评分更高，但也更依赖字幕和上下文。</p>
+
+        <h3>二、纪录单元：对象是过程，结构决定可看性</h3>
+        <p>纪录单元一般有明确的拍摄周期和主题，「海雾之下」就是典型：四集对应科考任务的四个阶段，每集结尾都留一个未解决的问题，推动下一集。这种结构的优点是看完一集有继续看的动力，缺点是不能跳集，跳了会丢线索。</p>
+        <p>对比之下，人物访谈类的纪录单元（如「手上有光」）每集独立，跳着看完全不影响。判断方法很简单：看片头有没有“上集回顾”，有则是连续结构，没有则多为独立结构。</p>
+        <div class="callout"><b>一个实用标准：</b>连续结构的纪录单元，单集时长通常在 35 分钟以上，因为要留出铺垫时间；独立结构的单集多在 15—25 分钟之间。用时长反推结构，准确率相当高。</div>
+
+        <h3>三、创意短片与实验动画：看方法，不看故事</h3>
+        <p>这两类内容的评价标准和前面完全不同。创意短片关心“这一集用了什么方法”，实验动画关心“这套方法能推到什么程度”。「拆解一间房」用定格动画拆房间，「回声实验」用波形驱动画面，都属于方法先行。</p>
+        <ul>
+          <li><b>建议从第二集入手：</b>第一集通常在建立方法，第二集才是方法真正发挥作用的地方。</li>
+          <li><b>横向对比比纵向追更有效：</b>同一合集里挑两集对比看，比按顺序看完收获更大。</li>
+          <li><b>时长不是问题：</b>单片 7—15 分钟，试错成本低，可以直接点开看前 60 秒判断。</li>
+        </ul>
+
+        <h3>四、方言单元：字幕策略决定观看门槛</h3>
+        <p>方言单元的差异主要体现在字幕策略上。「窄巷子宽日子」几乎全程方言且注释很少，对本地方言观众友好，对其他人有门槛；「方言档案」则把注释比例控制在 18% 左右，只解释影响理解的关键词，平衡做得更好。</p>
+        <p>如果你不熟悉对应方言，优先选注释比例高的作品；如果熟悉，则选注释少的版本，因为注释会打断语感。片库在每条方言作品的详情里标注了注释比例，这个数字比评分更能反映实际观看体验。</p>
+
+        <h3>五、剧情长片：唯一需要整块时间的类型</h3>
+        <p>剧情长片在片库里占比最高，但也是最需要“专门安排时间”的一类。「长夜将尽」112 分钟、单一场景、靠对话推进，中途暂停会明显削弱结构感。判断一部剧情长片是否值得投入，看两点：主要场景数量和对白占比。场景少于三个、对白占比高的作品，几乎都要求一次看完。</p>
+        <p>与之相对，多场景、有外景的剧情长片可以分段看，观看弹性大。片库在详情页给出了场景数和对白占比的粗略估计，这两个数字比“推荐指数”更有参考价值。</p>
+      </div>
+    </section>
+
+    <!-- 6 体验指南 -->
+    <section class="sec" id="guide">
+      <div class="sec-head">
+        <h2>观看顺序与选择路径</h2>
+        <span class="sub">从零开始怎么安排</span>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <span class="step-no">1</span>
+          <h3>先定时长，再定类型</h3>
+          <p>手上有 15 分钟，就看创意短片或实验动画；有 40 分钟，看纪录单元单集；有整晚，再考虑剧情长片。先按时长筛，能筛掉八成不合适的条目。</p>
+        </div>
+        <div class="step">
+          <span class="step-no">2</span>
+          <h3>用第二集判断是否追下去</h3>
+          <p>季播作品的第一集多在建立设定，第二集才见真章。先看第二集，如果第二集的信息密度和节奏合你口味，再回头补第一集，反之直接放弃。</p>
+        </div>
+        <div class="step">
+          <span class="step-no">3</span>
+          <h3>看更新节奏决定是否现在入坑</h3>
+          <p>还在更新的季播剧，入坑前确认下一次更新日期。如果距离下次更新超过两周，建议等完结再一次性看，避免忘掉前面的线索。</p>
+        </div>
+        <div class="step">
+          <span class="step-no">4</span>
+          <h3>相似条目横向比，不纵向追</h3>
+          <p>同一类型里挑两部同题材的对比看，比把一部看完更能建立判断力。比如「夜市十二点」和「窄巷子宽日子」都拍市井生活，对比着看差异非常明显。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7 要素对比 -->
+    <section class="sec" id="compare">
+      <div class="sec-head">
+        <h2>两类高频选择对照</h2>
+      </div>
+      <div class="compare">
+        <div class="col">
+          <h3>城市影像 · 适合什么时候看</h3>
+          <ul>
+            <li>通勤或碎片时间 <span>推荐</span></li>
+            <li>需要背景声 <span>推荐</span></li>
+            <li>想一次看完 <span>看单片时长</span></li>
+            <li>追连续剧情 <span>不推荐</span></li>
+            <li>反复看细节 <span>很适合</span></li>
+          </ul>
+        </div>
+        <div class="col">
+          <h3>纪录单元 · 适合什么时候看</h3>
+          <ul>
+            <li>有整块时间 <span>推荐</span></li>
+            <li>想跟一条线索 <span>推荐</span></li>
+            <li>跳集观看 <span>仅独立结构</span></li>
+            <li>中途暂停 <span>看结构而定</span></li>
+            <li>看完立刻换一部 <span>不太适合</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8 FAQ -->
+    <section class="sec" id="faq">
+      <div class="sec-head">
+        <h2>常见问答</h2>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>国精视频里的季播作品一般多久更新一次？</summary>
+          <div class="ans">目前片库里的季播作品多为每周更新一到两集，常见节奏是每周二、周五各更新一集。个别作品会一次性放出整季，例如「海雾之下」原本分两周上线，最终改为全 4 集一次解禁。入坑前看详情页的“下次更新”标注即可确认。</div>
+        </details>
+        <details>
+          <summary>城市影像和纪录单元到底有什么区别？</summary>
+          <div class="ans">城市影像的对象是空间，人物是空间里的活动元素，结构偏松散，适合随时看；纪录单元的对象是过程，通常有明确的拍摄周期和主题，结构更紧凑，连续结构需要按顺序看。判断方法：看片头有没有“上集回顾”，有则多为纪录单元的连续结构。</div>
+        </details>
+        <details>
+          <summary>第一次看国精视频，从哪一部开始比较好？</summary>
+          <div class="ans">如果只有十几分钟，建议从「拆解一间房」第二集或「回声实验」第一集入手；如果有四十分钟，从「海雾之下」第二集开始，单集完整且信息密度高；如果想看长片，「长夜将尽」是结构最清晰的一部。不建议第一部就选季播剧，容易卡在更新节奏上。</div>
+        </details>
+        <details>
+          <summary>方言单元的字幕注释多不多，听不懂能看吗？</summary>
+          <div class="ans">不同作品差异较大。「方言档案」的注释比例约 18%，只解释影响理解的关键词，不看方言也能跟上；「窄巷子宽日子」注释很少，更依赖语感。详情页会标注注释比例，不熟悉方言的观众优先选比例高的作品。</div>
+        </details>
+        <details>
+          <summary>实验动画的评价标准通常是什么？</summary>
+          <div class="ans">主要看方法的完整度和推进程度，而不是故事。具体看三点：这套方法是否在片中被推到极限、是否有明确的视觉逻辑、以及片长是否与方法匹配。太短会显得像测试片段，太长则容易重复。7 到 15 分钟是这类作品比较常见的长度。</div>
+        </details>
+        <details>
+          <summary>还在更新的剧，等完结再看会更好吗？</summary>
+          <div class="ans">取决于更新间隔。如果距离下次更新在两周以内，跟着更新看问题不大；超过两周，建议等完结后一次性看，尤其是连续结构的纪录单元和线索较多的季播剧，间隔太久容易忘掉前面的细节。</div>
+        </details>
+      </div>
+    </section>
+
+    <!-- 9 评论 -->
+    <section class="sec" id="comments">
+      <div class="sec-head">
+        <h2>观众评论</h2>
+        <span class="sub">近 30 天 · 16 条</span>
+      </div>
+      <div class="cmt-grid">
+        <div class="cmt"><span class="avatar" style="background:#e8b44a">林</span><div><div class="cm-name">林间小径 <em>11-25</em></div><div class="cm-text">旧城来信第 6 集那个晒台，三户人家错开时间用的细节拍得太准了，没有旁白反而更有味道。</div><div class="cm-ref">评论：旧城来信</div></div></div>
+        <div class="cmt"><span class="avatar" style="background:#5aa9e6">周</span><div><div class="cm-name">周末不加班 <em>11-25</em></div><div class="cm-text">海雾之下第二集看得我手心出汗，设备故障那段决策过程比很多剧情片都紧张。</div><div class="cm-ref">评论：海雾之下</div></div></div>
+        <div class="cmt"><span class="avatar" style="background:#7d6cf0">陈</span><div><div class="cm-name">陈年旧磁带 <em>11-24</em></div><div class="cm-text">沿江三公里我开了 0.75 倍速看，招牌细节确实多，原速有点跟不上。</div><div class="cm-ref">评论：沿江三公里</div></div></div>
+        <div class="cmt"><span class="avatar" style="background:#4cc38a">吴</span><div><div class="cm-name">吴记糖水 <em>11-24</em></div><div class="cm-text">夜市十二点第三集那个选位讲得挺实在，但后面两集节奏慢下来了，有点可惜。</div><div class="cm-ref">评论：夜市十二点</div></div></div>
+        <div class="cmt"><span class="avatar" style="background:#e8b44a">许</span><div><div class="cm-name">许多多 <em>11-23</em></div><div class="cm-text">拆解一间房第二集装回去多了三样东西，我暂停找了三遍才找齐，这种设计很讨喜。</div><div class="cm-ref">评论：拆解一间房</div></div></div>
+        <div class="cmt"><span class="avatar" style="background:#5aa9e6">何</span><div><div class="cm-name">何同学在南方 <em>11-23</em></div><div class="cm-text">方言档案闽南卷那段出海前的话，我家里老人也说过类似的，听的时候愣了一下。</div><div class="cm-ref">评论：方言档案</div></div></div>
+        <div class="cmt"><span class="avatar" style="background:#7d6cf0">郑</span><div><div class="cm-name">郑在输入 <em>11-22</em></div><div class="cm-text">手上有光第 7 集补瓷，全程几乎没配乐，手上的动作看得清清楚楚，很舒服。</div><div class="cm-ref">评论：手上有光</div></div></div>
+        <div class="cmt"><span class="avatar" style="background:#4cc38a">沈</span><div><div class="cm-name">沈默的观众 <em>11-21</em></div><div class="cm-text">纸上河流那段 90 秒不换镜确实厉害，但整体节奏偏慢，我分两次才看完。</div><div class="cm-ref">评论：纸上河流</div></div></div>
+        <div class="cmt"><span class="avatar" style="background:#e8b44a">韩</span><div><div class="cm-name">韩梅梅 <em>11-21</em></div><div class="cm-text">窄巷子宽日子第 9 集机位换了之后，整个巷子的空间感一下子清楚了，比前几集好看。</div><div class="cm-ref">评论：窄巷子宽日子</div></div></div>
+        <div class="cmt"><span class="avatar" style="background:#5aa9e6">马</span><div><div class="cm-name">马路口 <em>11-20</em></div><div class="cm-text">幕后十二小时第 4 集三次布光调整，看完再看正片，感觉完全不一样了。</div><div class="cm-ref">评论：幕后十二小时</div></div></div>
+        <div class="cmt"><span class="avatar" style="background:#7d6cf0">梁</span><div><div class="cm-name">梁上君子 <em>11-19</em></div><div class="cm-text">回声实验第一集和第三集对比看才有意思，单看一集会觉得只是效果展示。</div><div class="cm-ref">评论：回声实验</div></div></div>
+        <div class="cmt"><span class="avatar" style="background:#4cc38a">苏</span><div><div class="cm-name">苏打水 <em>11-18</em></div><div class="cm-text">长夜将尽我中途暂停了一次，回来之后确实有点接不上，建议真的留整晚看。</div><div class="cm-ref">评论：长夜将尽</div></div></div>
+        <div class="cmt"><span class="avatar" style="background:#e8b44a">白</span><div><div class="cm-name">白开水加冰 <em>11-17</em></div><div class="cm-text">方言单元的注释比例标注挺有用的，我选闽南卷之前特意看了这个数字。</div><div class="cm-ref">评论：方言单元</div></div></div>
+        <div class="cmt"><span class="avatar" style="background:#5aa9e6">顾</span><div><div class="cm-name">顾左右 <em>11-16</em></div><div class="cm-text">城市影像这一支整体不错，但有几部时长太长了，40 分钟以上的单片我基本看不完。</div><div class="cm-ref">评论：城市影像</div></div></div>
+        <div class="cmt"><span class="avatar" style="background:#7d6cf0">罗</span><div><div class="cm-name">罗小北 <em>11-15</em></div><div class="cm-text">拆解一间房收官那集拆的阁楼只有 6 平米，反而比前面几集更耐看，空间小信息反而集中。</div><div class="cm-ref">评论：拆解一间房</div></div></div>
+        <div class="cmt"><span class="avatar" style="background:#4cc38a">高</span><div><div class="cm-name">高处不寒 <em>11-13</em></div><div class="cm-text">海雾之下如果分两周更新其实更好，一次看完四集有点累，信息量太大。</div><div class="cm-ref">评论：海雾之下</div></div></div>
+      </div>
+    </section>
+
+    <!-- 10 相关资讯 -->
+    <section class="sec" id="news">
+      <div class="sec-head">
+        <h2>相关资讯</h2>
+      </div>
+      <div class="news-cards">
+        <a class="ncard" href="/#latest">
+          <img src="https://picsum.photos/seed/zixun-haiwu11/600/400" width="600" height="400" loading="lazy" alt="海雾之下全四集解禁资讯配图">
+          <div><div class="nc-t">海雾之下改为全集解禁</div><div class="nc-d">2026-11-25</div><div class="nc-s">原定分两周上线的四集纪录单元改为一次性放出，第 3、4 集补充了科考数据字幕。</div></div>
+        </a>
+        <a class="ncard" href="/#categories">
+          <img src="https://picsum.photos/seed/zixun-fangyan06/600/400" width="600" height="400" loading="lazy" alt="方言单元粤西卷新增剧集资讯配图">
+          <div><div class="nc-t">方言单元粤西卷新增 3 集</div><div class="nc-d">2026-11-23</div><div class="nc-s">粤西卷注释比例从 30% 下调至 18%，观看门槛降低，目前该卷共 4 集。</div></div>
+        </a>
+        <a class="ncard" href="/#featured">
+          <img src="https://picsum.photos/seed/zixun-jiucheng09/600/400" width="600" height="400" loading="lazy" alt="旧城来信第六集上线资讯配图">
+          <div><div class="nc-t">旧城来信第 6 集上线并附环境录音</div><div class="nc-d">2026-11-25</div><div class="nc-s">本集记录三户共用晒台的搬迁前一周，片尾附加了拍摄时的原始环境声。</div></div>
+        </a>
+        <a class="ncard" href="/#featured">
+          <img src="https://picsum.photos/seed/zixun-yanjiang13/600/400" width="600" height="400" loading="lazy" alt="沿江三公里推出双版本资讯配图">
+          <div><div class="nc-t">沿江三公里推出 0.75 倍速版本</div><div class="nc-d">2026-11-18</div><div class="nc-s">一镜到底单片新增慢速版本，官方说明称更适合观察画面中的招牌与店面细节。</div></div>
+        </a>
+        <a class="ncard" href="/#deepdive">
+          <img src="https://picsum.photos/seed/zixun-shichang15/600/400" width="600" height="400" loading="lazy" alt="城市影像与纪录单元讨论资讯配图">
+          <div><div class="nc-t">城市影像与纪录单元的边界讨论升温</div><div class="nc-d">2026-11-16</div><div class="nc-s">围绕旧城来信的归类出现分歧，部分观众认为其叙事性已接近纪录单元。</div></div>
+        </a>
+        <a class="ncard" href="/#featured">
+          <img src="https://picsum.photos/seed/zixun-zhishang18/600/400" width="600" height="400" loading="lazy" alt="纸上河流制作过程公开资讯配图">
+          <div><div class="nc-t">纸上河流公开 4 分钟制作过程</div><div class="nc-d">2026-11-11</div><div class="nc-s">片尾新增手绘纸片逐帧拍摄的幕后段落，可以看到纸片实际厚度与拍摄台布置。</div></div>
+        </a>
+      </div>
+    </section>
+
+    <!-- 11 相关推荐 -->
+    <section class="sec" id="related">
+      <div class="sec-head">
+        <h2>延伸方向与相关标签</h2>
+        <span class="sub">按内容方向索引</span>
+      </div>
+      <div class="tag-index">
+        <a href="/#featured">旧城来信 <b>城市</b></a>
+        <a href="/#featured">海雾之下 <b>纪录</b></a>
+        <a href="/#featured">拆解一间房 <b>定格</b></a>
+        <a href="/#featured">方言档案 <b>访谈</b></a>
+        <a href="/#featured">手上有光 <b>手艺</b></a>
+        <a href="/#featured">纸上河流 <b>手绘</b></a>
+        <a href="/#featured">窄巷子宽日子 <b>方言</b></a>
+        <a href="/#featured">回声实验 <b>声音</b></a>
+        <a href="/#deepdive">连续结构纪录单元</a>
+        <a href="/#deepdive">一镜到底作品</a>
+        <a href="/#guide">单片与合集比较</a>
+        <a href="/#faq">方言字幕策略</a>
+      </div>
+    </section>
+
+    <!-- 12 时间线 -->
+    <section class="sec" id="timeline">
+      <div class="sec-head">
+        <h2>近 30 天上线条目时间线</h2>
+      </div>
+      <div class="timeline">
+        <div class="tl-item"><div class="tl-date">2026-11-25</div><div class="tl-t">旧城来信 · 第 6 集</div><div class="tl-d">城市影像，单集 22 分钟，附原始环境录音。</div></div>
+        <div class="tl-item"><div class="tl-date">2026-11-25</div><div class="tl-t">海雾之下 · 全 4 集解禁</div><div class="tl-d">纪录单元，改为全集放出，补科考数据字幕。</div></div>
+        <div class="tl-item"><div class="tl-date">2026-11-23</div><div class="tl-t">方言单元 · 粤西卷 3 集</div><div class="tl-d">注释比例下调至 18%，观看门槛降低。</div></div>
+        <div class="tl-item"><div class="tl-date">2026-11-20</div><div class="tl-t">方言档案 · 闽南卷</div><div class="tl-d">六位母语者同题作答，出海前禁忌段落被广泛引用。</div></div>
+        <div class="tl-item"><div class="tl-date">2026-11-18</div><div class="tl-t">沿江三公里 · 单片</div><div class="tl-d">52 分钟一镜到底，提供原速与 0.75 倍速两版。</div></div>
+        <div class="tl-item"><div class="tl-date">2026-11-15</div><div class="tl-t">拆解一间房 · 第 5 集完结</div><div class="tl-d">收官集拆 6 平米阁楼，保留原有窗台痕迹。</div></div>
+        <div class="tl-item"><div class="tl-date">2026-11-11</div><div class="tl-t">纸上河流 · 单片</div><div class="tl-d">手绘逐帧 14 分钟，片尾附 4 分钟制作过程。</div></div>
+        <div class="tl-item"><div class="tl-date">2026-11-06</div><div class="tl-t">回声实验 · 全 4 集</div><div class="tl-d">声音驱动画面的实验合集，第 1、3 集建议对比观看。</div></div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 右辅助栏 -->
+  <aside class="side side-right" aria-label="辅助信息">
+    <div class="side-card">
+      <h3>本周热看榜</h3>
+      <ol class="rank-list">
+        <li><a href="/#featured"><span><span class="rt">海雾之下</span><br><span class="rs">纪录单元 · 4.8</span></span></a></li>
+        <li><a href="/#featured"><span><span class="rt">旧城来信</span><br><span class="rs">城市影像 · 4.7</span></span></a></li>
+        <li><a href="/#featured"><span><span class="rt">拆解一间房</span><br><span class="rs">创意短片 · 4.6</span></span></a></li>
+        <li><a href="/#featured"><span><span class="rt">纸上河流</span><br><span class="rs">实验动画 · 4.6</span></span></a></li>
+        <li><a href="/#featured"><span><span class="rt">长夜将尽</span><br><span class="rs">剧情长片 · 4.5</span></span></a></li>
+        <li><a href="/#featured"><span><span class="rt">沿江三公里</span><br><span class="rs">城市影像 · 4.5</span></span></a></li>
+        <li><a href="/#featured"><span><span class="rt">方言档案</span><br><span class="rs">方言单元 · 4.5</span></span></a></li>
+        <li><a href="/#featured"><span><span class="rt">夜市十二点</span><br><span class="rs">城市影像 · 4.4</span></span></a></li>
+      </ol>
+    </div>
+    <div class="side-card">
+      <h3>今日更新</h3>
+      <ul class="update-feed">
+        <li><div class="ut">旧城来信 第 6 集</div><div class="ud"><b>09:30</b> · 城市影像</div></li>
+        <li><div class="ut">海雾之下 全 4 集</div><div class="ud"><b>08:10</b> · 纪录单元</div></li>
+        <li><div class="ut">夜市十二点 第 5 集</div><div class="ud">昨天 21:10 · 城市影像</div></li>
+        <li><div class="ut">手上有光 第 7 集</div><div class="ud">昨天 18:40 · 人物访谈</div></li>
+        <li><div class="ut">方言单元 粤西卷</div><div class="ud">11-23 · 3 集新增</div></li>
+      </ul>
+    </div>
+    <div class="side-card">
+      <h3>类型速查</h3>
+      <div class="ch-list">
+        <a href="/#categories">90 分钟以上 <span class="c">386</span></a>
+        <a href="/#categories">30—60 分钟 <span class="c">274</span></a>
+        <a href="/#categories">15—30 分钟 <span class="c">318</span></a>
+        <a href="/#categories">15 分钟以内 <span class="c">262</span></a>
+      </div>
+    </div>
+  </aside>
+
+</div>
+
+<!-- 页尾 -->
+<footer class="site-foot">
+  <div class="foot-wrap">
+    <div class="foot-brand">
+      <a class="brand" href="/#top">
+        <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
+          <rect x="1" y="1" width="38" height="38" rx="11" fill="none" stroke="#e8b44a" stroke-width="1.6"/>
+          <path d="M15 12.5v15l13-7.5z" fill="#e8b44a"/>
+          <circle cx="11" cy="11" r="2" fill="#5aa9e6"/>
+          <circle cx="29" cy="29" r="2" fill="#5aa9e6"/>
+        </svg>
+        <span class="brand-name">在线看<span>国精</span></span>
+      </a>
+      <p>按题材、时长与更新节奏整理国精视频片库，提供类型差异解析、观看顺序建议与每日上线条目。</p>
+    </div>
+    <div class="foot-col">
+      <h4>内容分类</h4>
+      <a href="/#categories">剧情长片</a>
+      <a href="/#categories">纪录单元</a>
+      <a href="/#categories">创意短片</a>
+      <a href="/#categories">城市影像</a>
+      <a href="/#categories">实验动画</a>
+    </div>
+    <div class="foot-col">
+      <h4>看片参考</h4>
+      <a href="/#deepdive">类型差异解析</a>
+      <a href="/#guide">观看顺序指南</a>
+      <a href="/#compare">选择对照表</a>
+      <a href="/#timeline">上线条目时间线</a>
+      <a href="/#faq">常见问答</a>
+    </div>
+    <div class="foot-col">
+      <h4>社区</h4>
+      <a href="/#comments">观众评论</a>
+      <a href="/#news">相关资讯</a>
+      <a href="/#related">延伸标签</a>
+      <a href="/#latest">更新日历</a>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    <span>评分、热度与更新时间为站内示例数据，用于呈现条目信息结构。</span>
+    <span>© 2026 在线看国精 · 内容索引与观看导航</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var menuBtn = document.getElementById('menuBtn');
+  var nav = document.getElementById('mainNav');
+  if(menuBtn && nav){
+    menuBtn.addEventListener('click', function(){
+      var open = nav.classList.toggle('open');
+      menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    nav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A' && nav.classList.contains('open')){
+        nav.classList.remove('open');
+        menuBtn.setAttribute('aria-expanded','false');
+      }
+    });
+  }
+
+  var form = document.getElementById('searchForm');
+  var input = document.getElementById('searchInput');
+  var grid = document.getElementById('featuredGrid');
+  var empty = document.getElementById('searchEmpty');
+
+  function doFilter(){
+    var q = (input.value || '').trim().toLowerCase();
+    if(!grid) return;
+    var cards = grid.querySelectorAll('.card');
+    var shown = 0;
+    cards.forEach(function(card){
+      var keys = (card.getAttribute('data-keys') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var hit = !q || keys.indexOf(q) > -1 || text.indexOf(q) > -1;
+      card.style.display = hit ? '' : 'none';
+      if(hit) shown++;
+    });
+    if(empty) empty.style.display = (q && shown === 0) ? 'block' : 'none';
+    if(q){
+      var target = document.getElementById('featured');
+      if(target) target.scrollIntoView({behavior:'smooth', block:'start'});
+    }
+  }
+
+  if(form){
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      doFilter();
+    });
+  }
+  if(input){
+    input.addEventListener('input', function(){
+      if(!input.value.trim()) doFilter();
+    });
+  }
+})();
+</script>
+
+</body>
+          </html>
